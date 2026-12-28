@@ -24,7 +24,7 @@ RE:ALITY begins with a different question:
 
 ---
 
-### My favourite trilogy: The Truth Protocol
+### Your next favorite trilogy: The Truth Protocol
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/sindhuja-tiwari/The-Echoes-of-Truth/main/assets/images/Screenshot%20%2815%29.png" alt="The Truth Protocol — Evidence Lineage" width="100%">
